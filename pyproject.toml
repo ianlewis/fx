@@ -39,7 +39,7 @@ dependencies = [
     #       package (see buf.gen.yaml).
     "protobuf==7.36.2",
     "python-dateutil==2.9.0.post0",
-    "urllib3==2.8.0",
+    "urllib3==2.8.1",
 ]
 
 [project.scripts]
