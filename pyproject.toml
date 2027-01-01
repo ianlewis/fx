@@ -38,7 +38,7 @@ dependencies = [
     #       It also needs to match the version of the buf protocolbuffers
     #       package (see buf.gen.yaml).
     "protobuf==7.36.2",
-    "python-dateutil==2.9.0.post0",
+    "python-dateutil==4.0.0",
     "urllib3==2.8.0",
 ]
 
